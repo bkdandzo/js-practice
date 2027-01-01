@@ -44,7 +44,17 @@ let person = {
     name: "Kwame",
     hobbies: ["Swimming", "Gaming", "Singing"]
 }
-console.log(person.hobbies[1]);
+console.log(person.hobbies);
+
+let school = [
+    {name: "Tot To Teen", loaction: "Adenta",
+        services: function() {
+            return "We're here to worship"
+        }
+    },
+    {name: "ASDA", loaction:"Madina"}
+]
+console.log(church.services);
 
 
 
